@@ -1,0 +1,11 @@
+﻿sample_rank,market_rank,chain,name,consensus,market_cap_usd,snapshot_date,source
+1,1,BTC,Bitcoin,PoW,933744562985.69,2026-12-06,https://coinmarketcap.com/historical/20261206/
+2,2,ETH,Ethereum,PoS,175014899117.78,2026-12-06,https://coinmarketcap.com/historical/20261206/
+3,5,BNB,BNB,PoS,60320522909.59,2026-12-06,https://coinmarketcap.com/historical/20261206/
+4,7,SOL,Solana,PoS,36367189127.16,2026-12-06,https://coinmarketcap.com/historical/20261206/
+5,8,TRX,TRON,PoS,25094465472.15,2026-12-06,https://coinmarketcap.com/historical/20261206/
+6,9,HYPE,Hyperliquid,PoS,15689478015.34,2026-12-06,https://coinmarketcap.com/historical/20261206/
+7,10,ZEC,Zcash,PoW,13963962046.23,2026-12-06,https://coinmarketcap.com/historical/20261206/
+8,12,DOGE,Dogecoin,PoW,7704122463.03,2026-12-06,https://coinmarketcap.com/historical/20261206/
+9,14,XMR,Monero,PoW,5596990784.71,2026-12-06,https://coinmarketcap.com/historical/20261206/
+10,15,ADA,Cardano,PoS,4753891084.20,2026-12-06,https://coinmarketcap.com/historical/20261206/
