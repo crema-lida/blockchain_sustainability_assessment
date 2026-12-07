@@ -10,54 +10,54 @@
 
 Economic sustainability measures whether security incentives can persist when transaction fees are low, how consensus uses capital, and how much dilution comes from protocol issuance. The three components carry equal weight.
 
-$$
+```math
 E = \frac{100}{3}
 \left(
   \underbrace{F}_{\text{Security funding durability}}
   + \underbrace{K}_{\text{Security capital efficiency}}
   + \underbrace{Q}_{\text{Monetary scarcity}}
 \right).
-$$
+```
 
-**Security funding durability** $F$ reflects whether the current protocol can fund security indefinitely through new issuance.
+**Security funding durability** $`F`$ reflects whether the current protocol can fund security indefinitely through new issuance.
 
-| $F$ | Subsidy rule |
+| $`F`$ | Subsidy rule |
 | --- | --- |
 | 1.00 | The current protocol provides an indefinite subsidy funded by new issuance |
 | 0.00 | The subsidy funded by new issuance is finite or zero |
 
-**Security capital efficiency** $K$ depends on the consensus mechanism and whether the protocol can slash staked principal.
+**Security capital efficiency** $`K`$ depends on the consensus mechanism and whether the protocol can slash staked principal.
 
-| $K$ | Consensus mechanism |
+| $`K`$ | Consensus mechanism |
 | --- | --- |
 | 1.00 | Proof of stake (PoS) with protocol-level slashing of staked principal |
 | 0.50 | Proof of stake (PoS) without slashing of staked principal |
 | 0.00 | Proof of work (PoW) |
 
-**Monetary scarcity** is calculated as $Q=1/(1+g/2)$. Here $g$ is the long-run gross issuance rate under the current protocol at the current baseline scale. A finite subsidy is assigned a 0% rate after it runs out. Enter the rate in percentage points. For example, 2% gives $g=2$ and $Q=0.5$.
+**Monetary scarcity** is calculated as $`Q=1/(1+g/2)`$. Here $`g`$ is the long-run gross issuance rate under the current protocol at the current baseline scale. A finite subsidy is assigned a 0% rate after it runs out. Enter the rate in percentage points. For example, 2% gives $`g=2`$ and $`Q=0.5`$.
 
 ### Decentralization
 
-$$
+```math
 D = 100 \sqrt{
   \underbrace{\left(1-\sqrt{H_5}\right)}_{\text{Distribution of consensus power}}
   \,\cdot\,
   \underbrace{\frac{G}{1+C/500}}_{\text{Governance and independent verification}}
 }.
-$$
+```
 
-**Distribution of consensus power** is based on the concentration measure $H_5=\sum_{i=1}^{5}s_i^2$. Each $s_i$ is the share of one of the five largest identifiable controlling entities, expressed as a fraction between 0 and 1. Nodes run by the same operator are grouped together. Greater concentration raises $H_5$ and lowers the distribution factor.
+**Distribution of consensus power** is based on the concentration measure $`H_5=\sum_{i=1}^{5}s_i^2`$. Each $`s_i`$ is the share of one of the five largest identifiable controlling entities, expressed as a fraction between 0 and 1. Nodes run by the same operator are grouped together. Greater concentration raises $`H_5`$ and lowers the distribution factor.
 
-**Governance and independent verification** depend on the governance factor $G$ and the hardware cost $C$ of running a node. The governance factor reflects how protocol rules change and whether core validation software is open source.
+**Governance and independent verification** depend on the governance factor $`G`$ and the hardware cost $`C`$ of running a node. The governance factor reflects how protocol rules change and whether core validation software is open source.
 
-| $G$ | Governance structure |
+| $`G`$ | Governance structure |
 | --- | --- |
 | 1.00 | Open source, with protocol changes decided through social consensus |
 | 0.75 | Formal token-weighted signaling, checks among multiple governing parties, or reliance on a single dominant commercial client |
 | 0.50 | A single token-weighted governance system can directly change issuance or burn rules |
 | 0.25 | Core validation software is closed source |
 
-**Node hardware cost** is estimated in US dollars as $C=200+5R+100S$. The base cost is 200 USD. Memory $R$ is priced at 5 USD per GB and storage $S$ at 100 USD per TB. At the 500 USD hardware benchmark, the governance and independent verification factor is $G/2$.
+**Node hardware cost** is estimated in US dollars as $`C=200+5R+100S`$. The base cost is 200 USD. Memory $`R`$ is priced at 5 USD per GB and storage $`S`$ at 100 USD per TB. At the 500 USD hardware benchmark, the governance and independent verification factor is $`G/2`$.
 
 ## Data
 
